@@ -1,0 +1,997 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_label_50x25
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260825\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 17:31+0000\n"
+"PO-Revision-Date: 2026-12-07 17:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: en_GB\n"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/models/label_50x25_history.py:0
+msgid "Abra el historial desde la pantalla de etiquetas."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:res.groups.privilege,name:product_label_50x25.privilege_label_50x25_admin
+msgid "Administración de Etiquetas"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:res.groups,name:product_label_50x25.group_label_50x25_manager
+msgid "Administrador de Etiquetas 50x25"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_wizard
+msgid "Asistente de etiqueta 50x25 mm"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__barcode_is_valid
+msgid "Barcode Is Valid"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_relation_wizard_view_form
+msgid "Cancelar"
+msgstr "Cancel"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__measurement_quantity
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__measurement_quantity
+msgid "Cantidad"
+msgstr "Quantity"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__cl
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__cl
+msgid "Centilitros (cl)"
+msgstr "Centilitres (cl)"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid "Cerrar"
+msgstr "Close"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__company_id
+msgid "Company"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Compartir"
+msgstr "Share"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__company_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__company_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__company_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__company_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__company_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__company_id
+msgid "Compañía"
+msgstr "Company"
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_history_wizard
+msgid "Consultar historial de lote y vencimiento"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/models/label_50x25_config.py:0
+msgid "Consérvese fresco y seco."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__quantity
+msgid "Copias"
+msgstr "Copies"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__create_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__create_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__custom_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__legal_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__meta_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__simple_text_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__title_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__custom_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__legal_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__meta_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__simple_text_font_style__italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__title_font_style__italic
+msgid "Cursiva"
+msgstr "Italic"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__barcode
+msgid "Código de barras"
+msgstr "Barcode"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Datos Legales"
+msgstr "Legal information"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__product_data_ids
+msgid "Datos de productos"
+msgstr "Product data"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Datos del producto (se recuerdan)"
+msgstr "Remembered product data"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid ""
+"Datos del producto guardados. Si cambió el lote o el vencimiento, se "
+"sincronizaron con su grupo."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_config
+msgid "Datos generales de la etiqueta 50x25"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Datos generales guardados"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Datos guardados"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_relation_wizard.py:0
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Debe elegir un producto primero."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Debe elegir un producto."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Debe indicar el lote."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Debe indicar la fecha de vencimiento."
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Descargar PNG"
+msgstr "Download PNG"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__display_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_report_product_label_50x25_report_label_50x25__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__distributor
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__distributor
+msgid "Distribuidor"
+msgstr "Distributor"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.report_label_50x25
+msgid "EAN-13"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/models/label_50x25_history.py:0
+msgid "Edición del grupo"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: 0212"
+msgstr "e.g. 0212"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: 125 o 125,5"
+msgstr "e.g. 125 or 125.5"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: Consérvese fresco y seco."
+msgstr "e.g. Store in a cool, dry place."
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: DIST. EL ÉXITO MR"
+msgstr "e.g. GREENFIELD STORE"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: INVIMA NSA: 0007863-2019"
+msgstr "e.g. INVIMA NSA: 0007863-2019"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Ej: porciones"
+msgstr "e.g. servings"
+
+#. module: product_label_50x25
+#: model:ir.model.constraint,message:product_label_50x25.constraint_label_50x25_history_single_owner
+msgid "El historial debe pertenecer a un producto individual o a un grupo."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+msgid "El producto de la etiqueta ya no existe."
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "El producto no tiene un código EAN-13 válido: no se podrá imprimir."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+msgid "El producto «%(product)s» no tiene un código EAN-13 válido."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid ""
+"El producto «%(product)s» no tiene un código de barras EAN-13 válido (13 "
+"dígitos con dígito de control correcto)."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-javascript
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+msgid ""
+"Este dispositivo no es compatible con la función de compartir archivos."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-javascript
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+msgid "Este dispositivo no es compatible con la función de compartir."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/models/label_50x25_history.py:0
+msgid ""
+"Este historial no corresponde al producto o grupo actual. Vuelva a abrirlo."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__legal_font_style
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__legal_font_style
+msgid "Estilo (Legales)"
+msgstr "Style (legal information)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__meta_font_style
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__meta_font_style
+msgid "Estilo (Lote/F.V)"
+msgstr "Style (lot/expiry)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__custom_font_style
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__custom_font_style
+msgid "Estilo (Texto personalizado)"
+msgstr "Style (custom text)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__simple_text_font_style
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__simple_text_font_style
+msgid "Estilo (Texto simple)"
+msgstr "Style (simple text)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__title_font_style
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__title_font_style
+msgid "Estilo (Título)"
+msgstr "Style (title)"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_relation_wizard_view_form
+msgid ""
+"Estos productos compartirán únicamente lote y fecha de vencimiento.\n"
+"                    Los productos nuevos adoptarán el lote y vencimiento del grupo existente.\n"
+"                    En grupos nuevos se usará la fecha más frecuente de los productos seleccionados.\n"
+"                    Los productos que retire conservarán sus últimos valores.\n"
+"                    Para unir grupos distintos, retire primero los productos de su grupo anterior."
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Etiqueta"
+msgstr "Label"
+
+#. module: product_label_50x25
+#. odoo-javascript
+#. odoo-python
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+#: model:ir.actions.act_window,name:product_label_50x25.action_label_50x25_wizard
+#: model:ir.actions.report,name:product_label_50x25.action_report_label_50x25
+#: model:ir.ui.menu,name:product_label_50x25.menu_label_50x25_print
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Etiqueta 50x25 mm"
+msgstr "50x25 mm label"
+
+#. module: product_label_50x25
+#. odoo-javascript
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+msgid "Etiqueta de producto"
+msgstr "Product label"
+
+#. module: product_label_50x25
+#: model:ir.ui.menu,name:product_label_50x25.menu_label_50x25_root
+msgid "Etiquetas"
+msgstr "Labels"
+
+#. module: product_label_50x25
+#: model:ir.module.category,name:product_label_50x25.module_category_label_50x25
+msgid "Etiquetas 50x25"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.report_label_50x25
+msgid "F.V:"
+msgstr "EXP:"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__legal_font_family
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__legal_font_family
+msgid "Familia (Legales)"
+msgstr "Font (legal information)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__meta_font_family
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__meta_font_family
+msgid "Familia (Lote/F.V)"
+msgstr "Font (lot/expiry)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__custom_font_family
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__custom_font_family
+msgid "Familia (Texto personalizado)"
+msgstr "Font (custom text)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__simple_text_font_family
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__simple_text_font_family
+msgid "Familia (Texto simple)"
+msgstr "Font (simple text)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__title_font_family
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__title_font_family
+msgid "Familia (Título)"
+msgstr "Font (title)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__expiry_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__expiry_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__expiry_date
+msgid "Fecha de vencimiento"
+msgstr "Expiry date"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__label_type__general
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__label_type__general
+msgid "General"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Gestionar productos con el mismo lote"
+msgstr "Manage products sharing this lot"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__g
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__g
+msgid "Gramos (g)"
+msgstr "Grams (g)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__lot_group_id
+msgid "Grupo de lote"
+msgstr "Lot group"
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_lot_group
+msgid "Grupo de lote compartido para etiquetas"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__lot_group_id
+msgid "Grupo de productos"
+msgstr "Product group"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Guardar datos del producto"
+msgstr "Save product data"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Guardar datos generales"
+msgstr "Save company defaults"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_relation_wizard_view_form
+msgid "Guardar relaciones"
+msgstr "Save relationships"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Historial de lote y vencimiento"
+msgstr "Lot and expiry history"
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_history
+msgid "Historial de lote y vencimiento de etiquetas"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__id
+#: model:ir.model.fields,field_description:product_label_50x25.field_report_product_label_50x25_report_label_50x25__id
+msgid "ID"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Imprimir"
+msgstr "Print"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Información y Rotación"
+msgstr "Information and rotation"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,help:product_label_50x25.field_label_50x25_wizard__barcode
+msgid "International Article Number used for product identification."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__kg
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__kg
+msgid "Kilogramos (kg)"
+msgstr "Kilograms (kg)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__label_wizard_id
+msgid "Label Wizard"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Las copias deben estar entre 1 y %(max)s."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__write_uid
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__write_date
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__lb
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__lb
+msgid "Libras (lb)"
+msgstr "Pounds (lb)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__l
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__l
+msgid "Litros (l)"
+msgstr "Litres (l)"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_relation_wizard.py:0
+msgid ""
+"Los productos seleccionados pertenecen a grupos distintos. Retírelos de su "
+"grupo antes de unirlos a otro."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__lot_group_id
+msgid "Lot Group"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__lot_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__lot_name
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__lot_name
+msgid "Lote"
+msgstr "Lot"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__lot_name
+msgid "Lote actual"
+msgstr "Current lot"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__old_lot_name
+msgid "Lote anterior"
+msgstr "Previous lot"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_relation_wizard.py:0
+msgid "Lote de %s"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__new_lot_name
+msgid "Lote nuevo"
+msgstr "New lot"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Lote y F.V"
+msgstr "Lot and expiry"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.report_label_50x25
+msgid "Lote:"
+msgstr "Lot:"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__measurement_configured
+msgid "Measurement Configured"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__measurement_configured
+msgid "Medida configurada"
+msgstr "Measurement configured"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__mg
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__mg
+msgid "Miligramos (mg)"
+msgstr "Milligrams (mg)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__ml
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__ml
+msgid "Mililitros (ml)"
+msgstr "Millilitres (ml)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__source_product_name
+msgid "Modificado desde"
+msgstr "Changed from"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid "Modificado el"
+msgstr "Changed on"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__measurement_approximate
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__measurement_approximate
+msgid "Mostrar aproximado"
+msgstr "Show approximate indication"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__custom_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__legal_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__meta_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__simple_text_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__title_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__custom_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__legal_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__meta_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__simple_text_font_style__bold
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__title_font_style__bold
+msgid "Negrita"
+msgstr "Bold"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__custom_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__legal_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__meta_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__simple_text_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__title_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__custom_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__legal_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__meta_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__simple_text_font_style__bold_italic
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__title_font_style__bold_italic
+msgid "Negrita y Cursiva"
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-javascript
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+msgid "No se pudo abrir el diálogo de impresión."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-javascript
+#: code:addons/product_label_50x25/static/src/js/label_actions.js:0
+msgid "No se pudo compartir la imagen."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_lot_group__name
+msgid "Nombre del grupo"
+msgstr "Group name"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__custom_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__legal_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__meta_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__simple_text_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_config__title_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__custom_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__legal_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__meta_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__simple_text_font_style__normal
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__title_font_style__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__oz
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__oz
+msgid "Onzas (oz)"
+msgstr "Ounces (oz)"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Opcional"
+msgstr "Optional"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Opciones generales"
+msgstr "Company defaults"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Opciones generales (solo lectura)"
+msgstr "Company defaults (read only)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__measurement_custom_unit
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__measurement_custom_unit
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__custom
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__custom
+msgid "Otra unidad"
+msgstr "Custom unit"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+msgid "Parámetros de impresión inválidos."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.module.category,description:product_label_50x25.module_category_label_50x25
+msgid "Permisos para la gestión de etiquetas"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__approx_weight
+msgid "Peso aproximado"
+msgstr "Approximate weight"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__product_data_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__product_data_id
+msgid "Product Data"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__product_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__product_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__base_product_id
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__product_id
+msgid "Producto"
+msgstr "Product"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_relation_wizard_view_form
+msgid "Producto actual"
+msgstr "Current product"
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/report/label_50x25_report.py:0
+msgid "Producto de ejemplo"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__source_product_id
+msgid "Producto de origen"
+msgstr "Source product"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_relation_wizard_view_form
+msgid "Productos con el mismo lote"
+msgstr "Products sharing the same lot"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_relation_wizard__related_product_ids
+msgid "Productos relacionados"
+msgstr "Related products"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__invima_registry
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__invima_registry
+msgid "Registro INVIMA"
+msgstr "INVIMA registration"
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_relation_wizard
+msgid "Relacionar productos con el mismo lote"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_report_product_label_50x25_report_label_50x25
+msgid "Reporte etiqueta 50x25 mm"
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid "Restaurar anteriores"
+msgstr "Restore previous values"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__rotate
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__rotate
+msgid "Rotar 90°"
+msgstr "Rotate 90 degrees"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Se autocompleta con el nombre del producto"
+msgstr "Defaults to the product name"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid ""
+"Se conservan únicamente los últimos 10 cambios, desde la instalación de esta función.\n"
+"                    Restaurar recupera el lote y vencimiento anteriores de la fila elegida.\n"
+"                    En un grupo se aplicará a todos sus productos y quedará registrado como un nuevo cambio."
+msgstr "Only the last 10 changes are retained, starting when this feature was installed. Restore recovers the previous lot and expiry date from the selected row. For a group, all linked products are updated and a new history entry is recorded."
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Se usarán en todas las etiquetas."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__label_type__simple
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__label_type__simple
+msgid "Simple"
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.constraint,message:product_label_50x25.constraint_label_50x25_product_data_product_company_uniq
+msgid "Solo puede existir un registro por producto y compañía."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.constraint,message:product_label_50x25.constraint_label_50x25_config_company_uniq
+msgid "Solo puede existir una configuración de etiqueta por compañía."
+msgstr ""
+
+#. module: product_label_50x25
+#. odoo-python
+#: code:addons/product_label_50x25/wizard/label_50x25_wizard.py:0
+msgid "Solo un administrador puede guardar los datos generales."
+msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Texto Personalizado"
+msgstr "Custom text"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Texto Simple"
+msgstr "Simple text"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__approx_weight
+msgid "Texto de cantidad en etiqueta"
+msgstr "Quantity text on label"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__simple_text
+msgid "Texto de la etiqueta simple"
+msgstr "Simple label text"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Texto en etiqueta"
+msgstr "Text on label"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__simple_text
+msgid "Texto opcional"
+msgstr "Optional text"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_config__custom_text
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__custom_text
+msgid "Texto personalizado"
+msgstr "Custom text"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__label_type
+msgid "Tipo de etiqueta"
+msgstr "Label type"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Tipografía por sección"
+msgstr "Fonts by section"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_wizard_view_form
+msgid "Título"
+msgstr "Title"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__label_title
+msgid "Título en etiqueta"
+msgstr "Label title"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__label_title
+msgid "Título personalizado de la etiqueta"
+msgstr "Custom label title"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__measurement_unit
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__measurement_unit
+msgid "Unidad"
+msgstr "Unit"
+
+#. module: product_label_50x25
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_product_data__measurement_unit__ud
+#: model:ir.model.fields.selection,name:product_label_50x25.selection__label_50x25_wizard__measurement_unit__ud
+msgid "Unidades (ud)"
+msgstr "Units (ud)"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__changed_by_id
+msgid "Usuario"
+msgstr "User"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__expiry_date
+msgid "Vencimiento actual"
+msgstr "Current expiry"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__old_expiry_date
+msgid "Vencimiento anterior"
+msgstr "Previous expiry"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history__new_expiry_date
+msgid "Vencimiento nuevo"
+msgstr "New expiry"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_wizard__preview_png
+msgid "Vista previa"
+msgstr "Preview"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid ""
+"¿Restaurar el lote y vencimiento anteriores de esta fila? Si es un grupo, se"
+" aplicará a todos sus productos."
+msgstr ""
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_product_data__label_type
+msgid "Último tipo de etiqueta"
+msgstr "Last label type"
+
+#. module: product_label_50x25
+#: model:ir.model.fields,field_description:product_label_50x25.field_label_50x25_history_wizard__history_ids
+msgid "Últimos 10 cambios"
+msgstr "Last 10 changes"
+
+#. module: product_label_50x25
+#: model:ir.model,name:product_label_50x25.model_label_50x25_product_data
+msgid "Últimos datos de etiqueta por producto"
+msgstr ""

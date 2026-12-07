@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="label_50x25_relation_wizard_view_form" model="ir.ui.view">
+        <field name="name">label.50x25.relation.wizard.form</field>
+        <field name="model">label.50x25.relation.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Productos con el mismo lote">
+                <p class="text-muted">
+                    Estos productos compartirán únicamente lote y fecha de vencimiento.
+                    Los productos nuevos adoptarán el lote y vencimiento del grupo existente.
+                    En grupos nuevos se usará la fecha más frecuente de los productos seleccionados.
+                    Los productos que retire conservarán sus últimos valores.
+                    Para unir grupos distintos, retire primero los productos de su grupo anterior.
+                </p>
+                <group>
+                    <field name="label_wizard_id" invisible="1"/>
+                    <field name="company_id" invisible="1"/>
+                    <field name="base_product_id" string="Producto actual"/>
+                    <field name="related_product_ids" widget="many2many_tags"
+                           options="{'no_create': True, 'no_open': True}"/>
+                </group>
+                <footer>
+                    <button name="action_save" string="Guardar relaciones" type="object" class="btn-primary"/>
+                    <button string="Cancelar" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

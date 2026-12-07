@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_label_50x25" model="report.paperformat">
+        <field name="name">Etiqueta 50x25 mm</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">50</field>
+        <field name="page_height">25</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+    </record>
+
+    <record id="action_report_label_50x25" model="ir.actions.report">
+        <field name="name">Etiqueta 50x25 mm</field>
+        <field name="model">product.product</field>
+        <field name="report_type">qweb-html</field>
+        <field name="report_name">product_label_50x25.report_label_50x25</field>
+        <field name="report_file">product_label_50x25.report_label_50x25</field>
+        <field name="paperformat_id" ref="paperformat_label_50x25"/>
+    </record>
+</odoo>

@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_label_50x25_config_user,label.50x25.config user,model_label_50x25_config,base.group_user,1,0,0,0
+access_label_50x25_config_manager,label.50x25.config manager,model_label_50x25_config,group_label_50x25_manager,1,1,1,1
+access_label_50x25_product_data_user,label.50x25.product.data user,model_label_50x25_product_data,base.group_user,1,1,1,1
+access_label_50x25_wizard_user,label.50x25.wizard user,model_label_50x25_wizard,base.group_user,1,1,1,1
+access_label_50x25_lot_group_user,label.50x25.lot.group user,model_label_50x25_lot_group,base.group_user,1,1,1,1
+access_label_50x25_relation_wizard_user,label.50x25.relation.wizard user,model_label_50x25_relation_wizard,base.group_user,1,1,1,1
+access_label_50x25_history_user,label.50x25.history user,model_label_50x25_history,base.group_user,1,0,0,0
+access_label_50x25_history_wizard_user,label.50x25.history.wizard user,model_label_50x25_history_wizard,base.group_user,1,1,1,1

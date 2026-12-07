@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_label_50x25">
+        <t t-call="web.basic_layout">
+            <style>
+                <t t-out="css_fonts"/>
+                @page {
+                    size: <t t-out="page_width"/>mm <t t-out="page_height"/>mm;
+                    margin: 0 !important;
+                }
+                html, body {
+                    width: <t t-out="page_width"/>mm;
+                    margin: 0 !important; padding: 0 !important;
+                    background: #fff;
+                }
+                .header, .footer, .o_report_header, .o_report_footer {
+                    display: none !important;
+                }
+                .article, .page, .o_article, .o_page {
+                    width: 100% !important;
+                    min-width: 0 !important; max-width: none !important;
+                    min-height: 0 !important;
+                    margin: 0 !important; padding: 0 !important;
+                    background: transparent !important;
+                }
+                .o_label_page {
+                    position: relative;
+                    width: <t t-out="page_width"/>mm;
+                    height: <t t-out="page_height"/>mm;
+                    overflow: hidden;
+                    margin: 0 !important; padding: 0 !important;
+                    box-sizing: border-box;
+                }
+                .o_label_page.o_label_break { page-break-after: always; break-after: page; }
+                .o_label_50x25 {
+                    position: absolute; top: 0; left: 0;
+                    width: 50mm; height: 25mm; box-sizing: border-box;
+                    padding: 1mm 1.5mm 0.8mm; overflow: hidden;
+                    display: flex; flex-direction: column;
+                    font-family: Arial, Helvetica, sans-serif; color: #000;
+                }
+                /* Giro de 90° en sentido horario dentro de una página de 25x50 mm. */
+                .o_rotated .o_label_50x25 { left: 25mm; transform-origin: top left; transform: rotate(90deg); }
+                .o_label_50x25 .o_title {
+                    text-align: center; font-weight: bold; line-height: 1.1;
+                    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+                    border-bottom: 0.2mm solid #000; padding-bottom: 0.3mm;
+                }
+                .o_label_50x25 .o_meta {
+                    display: flex; justify-content: space-around;
+                    font-size: 6.5pt; font-weight: bold; line-height: 1.2; padding: 0.4mm 0;
+                }
+                .o_label_50x25 .o_body { display: flex; flex: 1; min-height: 0; }
+                .o_label_50x25 .o_info { width: 44%; padding-right: 1mm; overflow: hidden; }
+                .o_label_50x25 .o_legal { font-size: 4.8pt; line-height: 1.2; text-transform: uppercase; }
+                .o_label_50x25 .o_custom {
+                    font-size: 4.2pt; line-height: 1.25; margin-top: 1mm; white-space: pre-line;
+                }
+                .o_label_50x25 .o_approx_weight {
+                    position: absolute; bottom: 0.8mm; left: 1.5mm;
+                    font-size: 4.5pt; font-weight: bold; line-height: 1;
+                }
+                .o_label_50x25 .o_barcode {
+                    width: 56%; display: flex; align-items: flex-end; justify-content: flex-end;
+                }
+                .o_label_50x25 .o_barcode img { width: 100%; height: 14mm; margin-left: 1mm; }
+                .o_label_50x25 .o_simple_text {
+                    text-align: center; font-size: 6.5pt; font-weight: bold; line-height: 1.2;
+                    padding: 0.5mm 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+                }
+                .o_label_50x25 .o_barcode_full { flex: 1; min-height: 0; padding-top: 0.3mm; }
+                .o_label_50x25 .o_barcode_full img { display: block; width: 100%; height: 100%; }
+            </style>
+            <t t-foreach="copies" t-as="copy">
+                <div t-attf-class="o_label_page #{'o_rotated' if rotate else ''} #{'' if copy_last else 'o_label_break'}">
+                    <div class="o_label_50x25">
+                        <div class="o_title" t-att-style="title_style" t-out="title"/>
+                        <t t-if="label_type == 'simple'">
+                            <div class="o_simple_text" t-if="simple_text" t-att-style="simple_text_style" t-out="simple_text"/>
+                            <div class="o_barcode_full">
+                                <img t-attf-src="/report/barcode/?barcode_type=EAN13&amp;value=#{barcode}&amp;width=1200&amp;height=350&amp;humanreadable=1&amp;quiet=0" alt="EAN-13"/>
+                            </div>
+                        </t>
+                        <t t-else="">
+                            <div class="o_meta" t-att-style="meta_style">
+                                <span>Lote: <t t-out="lot_name"/></span>
+                                <span>F.V: <t t-out="expiry_text"/></span>
+                            </div>
+                            <div class="o_body">
+                                <div class="o_info">
+                                    <div class="o_legal" t-att-style="legal_style">
+                                        <div t-if="invima_registry" t-out="invima_registry"/>
+                                        <div t-if="distributor" t-out="distributor"/>
+                                    </div>
+                                    <div class="o_custom" t-if="custom_text" t-att-style="custom_style" t-out="custom_text"/>
+                                </div>
+                                <div class="o_barcode">
+                                    <img t-attf-src="/report/barcode/?barcode_type=EAN13&amp;value=#{barcode}&amp;width=600&amp;height=350&amp;humanreadable=1&amp;quiet=0" alt="EAN-13"/>
+                                </div>
+                            </div>
+                        </t>
+                        <div class="o_approx_weight"
+                             t-if="approx_weight and label_type == 'general'"
+                             t-out="approx_weight"/>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

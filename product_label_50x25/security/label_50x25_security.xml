@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_label_50x25" model="ir.module.category">
+        <field name="name">Etiquetas 50x25</field>
+        <field name="description">Permisos para la gestión de etiquetas</field>
+        <field name="sequence">50</field>
+    </record>
+
+    <record id="privilege_label_50x25_admin" model="res.groups.privilege">
+        <field name="name">Administración de Etiquetas</field>
+        <field name="category_id" ref="module_category_label_50x25"/>
+    </record>
+
+    <record id="group_label_50x25_manager" model="res.groups">
+        <field name="name">Administrador de Etiquetas 50x25</field>
+        <field name="privilege_id" ref="privilege_label_50x25_admin"/>
+    </record>
+
+    <record id="rule_label_50x25_config_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (datos generales): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_config"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_50x25_product_data_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (lote por producto): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_product_data"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_50x25_lot_group_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (grupos de lote): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_lot_group"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_50x25_relation_wizard_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (relaciones): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_relation_wizard"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_50x25_history_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (historial): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_history"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_50x25_history_wizard_company" model="ir.rule">
+        <field name="name">Etiqueta 50x25 (consulta de historial): multi-compañía</field>
+        <field name="model_id" ref="model_label_50x25_history_wizard"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

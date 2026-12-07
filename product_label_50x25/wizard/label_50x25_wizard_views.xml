@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="label_50x25_wizard_view_form" model="ir.ui.view">
+        <field name="name">label.50x25.wizard.form</field>
+        <field name="model">label.50x25.wizard</field>
+        <field name="arch" type="xml">
+            <form js_class="label_50x25_autosave" string="Etiqueta 50x25 mm" create="false" delete="false" duplicate="false">
+                <header>
+                    <button name="action_print" string="Imprimir" type="object"
+                            class="btn-primary" data-hotkey="p"/>
+                    <button name="action_download_png" string="Descargar PNG" type="object"/>
+                    <button name="action_save_product_data" string="Guardar datos del producto"
+                            type="object" invisible="not product_id"/>
+                    <button name="action_share_png" string="Compartir" type="object"/>
+                    <button name="action_save_defaults" string="Guardar datos generales"
+                            type="object"
+                            groups="product_label_50x25.group_label_50x25_manager"/>
+                </header>
+                <sheet>
+                    <field name="company_id" invisible="1"/>
+                    <field name="barcode_is_valid" invisible="1"/>
+                    <div class="alert alert-warning" role="alert"
+                         invisible="not product_id or barcode_is_valid">
+                        El producto no tiene un código EAN-13 válido: no se podrá imprimir.
+                    </div>
+                    <group>
+                        <group string="Etiqueta">
+                            <field name="label_type" widget="radio" options="{'horizontal': true}"/>
+                            <field name="product_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="label_title"
+                                   placeholder="Se autocompleta con el nombre del producto"/>
+                            <field name="barcode"/>
+                            <field name="quantity"/>
+                        </group>
+                        <group string="Datos del producto (se recuerdan)">
+                            <field name="lot_name" placeholder="Ej: 0212"
+                                   invisible="label_type != 'general'"/>
+                            <field name="expiry_date" invisible="label_type != 'general'"/>
+                            <field name="measurement_configured" invisible="1"/>
+                            <field name="measurement_quantity" placeholder="Ej: 125 o 125,5"
+                                   invisible="label_type != 'general'"/>
+                            <field name="measurement_unit" invisible="label_type != 'general'"/>
+                            <field name="measurement_custom_unit" placeholder="Ej: porciones"
+                                   invisible="label_type != 'general' or measurement_unit != 'custom'"/>
+                            <!-- The form handles autosave after onchange refreshes the preview. -->
+                            <field name="measurement_approximate" widget="boolean_toggle"
+                                   options="{'autosave': False}"
+                                   invisible="label_type != 'general'"/>
+                            <field name="approx_weight" string="Texto en etiqueta" readonly="1" force_save="1"
+                                   invisible="label_type != 'general' or not approx_weight"/>
+                            <field name="simple_text" placeholder="Opcional"
+                                   invisible="label_type != 'simple'"/>
+                            <div colspan="2" invisible="label_type != 'general' or not product_id">
+                                <button name="action_manage_relations" string="Gestionar productos con el mismo lote"
+                                        type="object" class="btn-link" icon="fa-link"/>
+                            </div>
+                            <div colspan="2" invisible="not product_id">
+                                <button name="action_open_history" string="Historial de lote y vencimiento"
+                                        type="object" class="btn-link" icon="fa-history"/>
+                            </div>
+                        </group>
+                    </group>
+
+                    <div class="d-flex justify-content-center w-100 my-4">
+                        <field name="preview_png" widget="image"
+                            options="{'size': [450, 225]}" readonly="1"
+                            class="border rounded shadow-sm"/>
+                    </div>
+
+                    <group string="Opciones generales"
+                           groups="product_label_50x25.group_label_50x25_manager">
+                        <group string="Información y Rotación">
+                            <field name="invima_registry"
+                                   placeholder="Ej: INVIMA NSA: 0007863-2019"
+                                   invisible="label_type != 'general'"/>
+                            <field name="distributor" placeholder="Ej: DIST. EL ÉXITO MR"
+                                   invisible="label_type != 'general'"/>
+                            <field name="custom_text"
+                                   placeholder="Ej: Consérvese fresco y seco."
+                                   invisible="label_type != 'general'"/>
+                            <field name="rotate"/>
+                        </group>
+                        <group string="Tipografía por sección">
+                            <group string="Título">
+                                <field name="title_font_family"/>
+                                <field name="title_font_style"/>
+                            </group>
+                            <group string="Lote y F.V" invisible="label_type != 'general'">
+                                <field name="meta_font_family"/>
+                                <field name="meta_font_style"/>
+                            </group>
+                            <group string="Datos Legales"
+                                   invisible="label_type != 'general'">
+                                <field name="legal_font_family"/>
+                                <field name="legal_font_style"/>
+                            </group>
+                            <group string="Texto Personalizado"
+                                   invisible="label_type != 'general'">
+                                <field name="custom_font_family"/>
+                                <field name="custom_font_style"/>
+                            </group>
+                            <group string="Texto Simple" invisible="label_type != 'simple'">
+                                <field name="simple_text_font_family"/>
+                                <field name="simple_text_font_style"/>
+                            </group>
+                        </group>
+                    </group>
+                    <group string="Opciones generales (solo lectura)"
+                           groups="!product_label_50x25.group_label_50x25_manager">
+                        <group string="Información y Rotación">
+                            <field name="invima_registry" readonly="1"
+                                   invisible="label_type != 'general'"/>
+                            <field name="distributor" readonly="1"
+                                   invisible="label_type != 'general'"/>
+                            <field name="custom_text" readonly="1"
+                                   invisible="label_type != 'general'"/>
+                            <field name="rotate" readonly="1"/>
+                        </group>
+                        <group string="Tipografía por sección">
+                            <group string="Título">
+                                <field name="title_font_family" readonly="1"/>
+                                <field name="title_font_style" readonly="1"/>
+                            </group>
+                            <group string="Lote y F.V" invisible="label_type != 'general'">
+                                <field name="meta_font_family" readonly="1"/>
+                                <field name="meta_font_style" readonly="1"/>
+                            </group>
+                            <group string="Datos Legales"
+                                   invisible="label_type != 'general'">
+                                <field name="legal_font_family" readonly="1"/>
+                                <field name="legal_font_style" readonly="1"/>
+                            </group>
+                            <group string="Texto Personalizado"
+                                   invisible="label_type != 'general'">
+                                <field name="custom_font_family" readonly="1"/>
+                                <field name="custom_font_style" readonly="1"/>
+                            </group>
+                            <group string="Texto Simple" invisible="label_type != 'simple'">
+                                <field name="simple_text_font_family" readonly="1"/>
+                                <field name="simple_text_font_style" readonly="1"/>
+                            </group>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_label_50x25_wizard" model="ir.actions.act_window">
+        <field name="name">Etiqueta 50x25 mm</field>
+        <field name="res_model">label.50x25.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+</odoo>
