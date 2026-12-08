@@ -10,7 +10,7 @@ where supported. Browser and printer settings determine physical output size.
 Print Master integration is a separate optional addon and is not required.
 Source code is included under AGPL-3; bundled fonts retain their OFL license.
     """,
-    "version": "19.0.1.11.3",
+    "version": "19.0.1.11.4",
     "author": "Diego Alexander Pinzon Camargo",
     "maintainer": "Diego Alexander Pinzon Camargo",
     "website": "https://github.com/dpinzon-dev/product_label_50x25/tree/19.0",
