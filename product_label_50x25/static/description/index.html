@@ -10,10 +10,72 @@
         <li>Company defaults, product label data, lot groups and change history.</li>
         <li>PNG file sharing on browsers and devices that support native sharing.</li>
     </ul>
+
+    <section class="my-4">
+        <h2>General label preview</h2>
+        <p>Prepare a label with the product name, lot, expiry date and EAN-13 barcode.
+            Add registration and distributor information, custom text and the product
+            quantity. Check the result in the preview before printing.</p>
+        <p class="small text-muted">Screenshots use fictional demonstration data.</p>
+        <figure class="mb-0">
+            <a href="02-general-label-detail.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="02-general-label-detail.jpg" class="img-fluid w-100 border rounded"
+                     alt="General product label with lot, expiry date, quantity and EAN-13 barcode"
+                     width="1390" height="900"/>
+            </a>
+            <figcaption class="small text-muted mt-2">General label with remembered product data and a live preview.</figcaption>
+        </figure>
+    </section>
+
+    <section class="my-4">
+        <h2>Simple label preview</h2>
+        <p>Create a compact label focused on the product name and barcode. Choose
+            how many copies to print and edit the optional text when needed.</p>
+        <figure class="mb-0">
+            <a href="04-simple-label.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="04-simple-label.jpg" class="img-fluid w-100 border rounded"
+                     alt="Simple product label with the product name, EAN-13 barcode and print copy settings"
+                     width="1920" height="911"/>
+            </a>
+            <figcaption class="small text-muted mt-2">Simple label layout with product name, barcode and copy settings.</figcaption>
+        </figure>
+    </section>
+
+    <section class="my-4">
+        <h2>Font options</h2>
+        <p>Choose fonts separately for the product title, lot and expiry date,
+            legal information, custom text and simple-label text. Change the font
+            family and style of each section to suit your label design.</p>
+        <figure class="mb-0">
+            <a href="06-font-options.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="06-font-options.jpg" class="img-fluid w-100 border rounded"
+                     alt="Font family selector and separate font settings for each label section"
+                     width="1920" height="911"/>
+            </a>
+            <figcaption class="small text-muted mt-2">Font selection with section-specific family and style settings.</figcaption>
+        </figure>
+    </section>
+
+    <section class="my-4">
+        <h2>Lot and expiry history</h2>
+        <p>Review the last 10 changes to a product's lot and expiry date. Each
+            history entry shows when the change was made, who made it, and the
+            previous and new values. Restore previous values when needed; the
+            restoration is recorded as a new change.</p>
+        <figure class="mb-0">
+            <a href="09-lot-expiry-history.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="09-lot-expiry-history.jpg" class="img-fluid w-100 border rounded"
+                     alt="Lot and expiry history with the change timestamp, user, previous values and restore action"
+                     width="1920" height="855"/>
+            </a>
+            <figcaption class="small text-muted mt-2">History of lot and expiry changes, with an option to restore previous values.</figcaption>
+        </figure>
+    </section>
+
     <h2>Requirements and setup</h2>
     <p>Requires Odoo 19 Products, Pillow and ReportLab in Odoo's Python environment.
-        No printing service is required. Install the app, open Etiquetas, select a
-        product with a valid EAN-13 barcode and configure your label.</p>
+        No printing service is required. Install the app, open the Labels menu,
+        select a product with a valid EAN-13 barcode and configure your label.</p>
     <h2>Printing</h2>
     <p>Browser printing opens the standard print dialog. Set paper to 50 x 25 mm,
         use actual size, disable headers and footers and test your printer margins.
@@ -27,5 +89,5 @@
         defaults. Code is supplied under GNU AGPL version 3. Bundled fonts retain
         the SIL Open Font License 1.1. See LICENSE, THIRD_PARTY_NOTICES.md and README.md.</p>
     <p>Author and maintainer: Diego Alexander Pinzon Camargo.</p>
-<p><a href="product_label_50x25_source.zip">Download corresponding source code (AGPL-3)</a></p>
+    <p><a href="product_label_50x25_source.zip">Download corresponding source code (AGPL-3)</a></p>
 </section>
