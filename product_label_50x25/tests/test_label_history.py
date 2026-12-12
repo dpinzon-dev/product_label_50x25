@@ -187,3 +187,77 @@ class TestLabelHistory(TransactionCase):
             entry.with_user(user).read(["old_lot_name"])
         data.unlink()
         self.assertFalse(entry.exists())
+
+    def test_apply_recorded_values_as_current_for_another_lot(self):
+        data = self._individual()
+        recorded_date = self.expiry + datetime.timedelta(days=10)
+        data.write({"lot_name": "LOTE-B", "expiry_date": recorded_date})
+        recorded = self._entries(data)
+        data.write({"lot_name": "LOTE-C", "expiry_date": self.expiry + datetime.timedelta(days=20)})
+        wizard, popup, context = self._open(data)
+        action = recorded.with_context(context).action_apply()
+        self.assertEqual(action["res_id"], wizard.id)
+        self.assertEqual(data.lot_name, "LOTE-B")
+        self.assertEqual(data.expiry_date, recorded_date)
+        self.assertEqual(wizard.lot_name, "LOTE-B")
+        self.assertEqual(wizard.expiry_date, recorded_date)
+        self.assertEqual(data.label_title, "Título propio")
+        self.assertEqual(data.approx_weight, "250 g")
+        self.assertEqual(data.simple_text, "Texto propio")
+        self.assertEqual(self._entries(data)[0].old_lot_name, "LOTE-C")
+        self.assertEqual(self._entries(data)[0].new_lot_name, "LOTE-B")
+
+    def test_apply_recorded_group_values_from_any_member(self):
+        group, members = self._group()
+        recorded_date = self.expiry + datetime.timedelta(days=10)
+        members[0].write({"lot_name": "LOTE-B", "expiry_date": recorded_date})
+        recorded = self._entries(group)
+        members[1].write({"lot_name": "LOTE-C", "expiry_date": False})
+        wizard, popup, context = self._open(members[2])
+        recorded.with_context(context).action_apply()
+        self.assertEqual(set(members.mapped("lot_name")), {"LOTE-B"})
+        self.assertEqual(set(members.mapped("expiry_date")), {recorded_date})
+        self.assertEqual(wizard.expiry_date, recorded_date)
+        self.assertEqual(self._entries(group)[0].source_product_id, members[2].product_id)
+        self.assertEqual(len(self._entries(group)), 3)
+
+    def test_applying_already_current_values_does_not_duplicate_history(self):
+        data = self._individual()
+        data.lot_name = "LOTE-B"
+        recorded = self._entries(data)
+        wizard, popup, context = self._open(data)
+        recorded.with_context(context).action_apply()
+        self.assertEqual(len(self._entries(data)), 1)
+        self.assertEqual(data.lot_name, "LOTE-B")
+
+    def test_apply_oldest_recorded_values_respects_ten_entry_limit(self):
+        data = self._individual()
+        for index in range(10):
+            data.lot_name = str(index)
+        oldest = self._entries(data)[-1]
+        wizard, popup, context = self._open(data)
+        oldest.with_context(context).action_apply()
+        self.assertEqual(data.lot_name, "0")
+        self.assertEqual(wizard.lot_name, "0")
+        self.assertEqual(len(self._entries(data)), 10)
+        self.assertFalse(oldest.exists())
+
+    def test_cannot_apply_another_products_recorded_values(self):
+        first = self._individual()
+        other = self._individual(self.products[1])
+        first.lot_name = "LOTE-B"
+        wizard, popup, context = self._open(other)
+        with self.assertRaises(ValidationError):
+            self._entries(first).with_context(context).action_apply()
+        self.assertEqual(other.lot_name, "INICIAL")
+
+    def test_internal_user_can_apply_recorded_values(self):
+        user = new_test_user(self.env, login="label_history_apply_user", groups="base.group_user")
+        data = self._individual()
+        data.lot_name = "LOTE-B"
+        recorded = self._entries(data)
+        data.lot_name = "LOTE-C"
+        wizard, popup, context = self._open(data, user)
+        recorded.with_user(user).with_context(context).action_apply()
+        self.assertEqual(data.lot_name, "LOTE-B")
+        self.assertEqual(self._entries(data)[0].changed_by_id, user)

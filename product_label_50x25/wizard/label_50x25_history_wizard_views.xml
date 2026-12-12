@@ -7,7 +7,8 @@
             <form string="Historial de lote y vencimiento" create="false" delete="false">
                 <p class="text-muted">
                     Se conservan únicamente los últimos 10 cambios, desde la instalación de esta función.
-                    Restaurar recupera el lote y vencimiento anteriores de la fila elegida.
+                    Usar como actual aplica el lote nuevo y vencimiento nuevo de la fila elegida,
+                    para imprimir etiquetas de ese lote. Restaurar anteriores deshace ese cambio.
                     En un grupo se aplicará a todos sus productos y quedará registrado como un nuevo cambio.
                 </p>
                 <group>
@@ -27,6 +28,9 @@
                         <field name="old_expiry_date"/>
                         <field name="new_lot_name"/>
                         <field name="new_expiry_date"/>
+                        <button name="action_apply" type="object" string="Usar como actual"
+                                icon="fa-check"
+                                confirm="¿Usar el lote nuevo y vencimiento nuevo de esta fila como valores actuales? Si es un grupo, se aplicará a todos sus productos."/>
                         <button name="action_restore" type="object" string="Restaurar anteriores"
                                 icon="fa-undo"
                                 confirm="¿Restaurar el lote y vencimiento anteriores de esta fila? Si es un grupo, se aplicará a todos sus productos."/>

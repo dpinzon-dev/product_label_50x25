@@ -844,9 +844,10 @@ msgstr "Defaults to the product name"
 #: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
 msgid ""
 "Se conservan únicamente los últimos 10 cambios, desde la instalación de esta función.\n"
-"                    Restaurar recupera el lote y vencimiento anteriores de la fila elegida.\n"
+"                    Usar como actual aplica el lote nuevo y vencimiento nuevo de la fila elegida,\n"
+"                    para imprimir etiquetas de ese lote. Restaurar anteriores deshace ese cambio.\n"
 "                    En un grupo se aplicará a todos sus productos y quedará registrado como un nuevo cambio."
-msgstr "Only the last 10 changes are retained, starting when this feature was installed. Restore recovers the previous lot and expiry date from the selected row. For a group, all linked products are updated and a new history entry is recorded."
+msgstr "Only the last 10 changes are retained, starting when this feature was installed. Use as current applies the new lot and new expiry date from the selected row so you can print labels for that batch. Restore previous values undoes that change. For a group, all linked products are updated and a new history entry is recorded."
 
 #. module: product_label_50x25
 #. odoo-python
@@ -995,3 +996,13 @@ msgstr "Last 10 changes"
 #: model:ir.model,name:product_label_50x25.model_label_50x25_product_data
 msgid "Últimos datos de etiqueta por producto"
 msgstr ""
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid "Usar como actual"
+msgstr "Use as current"
+
+#. module: product_label_50x25
+#: model_terms:ir.ui.view,arch_db:product_label_50x25.label_50x25_history_wizard_view_form
+msgid "¿Usar el lote nuevo y vencimiento nuevo de esta fila como valores actuales? Si es un grupo, se aplicará a todos sus productos."
+msgstr "Use the new lot and new expiry date from this row as the current values? For a group, all linked products will be updated."

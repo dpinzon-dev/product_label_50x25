@@ -73,6 +73,14 @@ class Label50x25History(models.Model):
         audit.search(domain, order="id desc", offset=10).unlink()
 
     def action_restore(self):
+        """Undo a recorded change by recovering its previous values."""
+        return self._apply_snapshot("old")
+
+    def action_apply(self):
+        """Reuse the recorded lot/date as current values for another label run."""
+        return self._apply_snapshot("new")
+
+    def _apply_snapshot(self, prefix):
         self.ensure_one()
         self.check_access("read")
         wizard_id = self.env.context.get("label_history_wizard_id")
@@ -91,8 +99,11 @@ class Label50x25History(models.Model):
                 "Este historial no corresponde al producto o grupo actual. Vuelva a abrirlo."
             ))
         owner.check_access("write")
-        # Copy the values first: retention can delete this entry during restore.
-        values = {"lot_name": self.old_lot_name, "expiry_date": self.old_expiry_date}
+        # Copy first: recording this application can prune the selected entry.
+        values = {
+            "lot_name": self[f"{prefix}_lot_name"],
+            "expiry_date": self[f"{prefix}_expiry_date"],
+        }
         if data.lot_group_id:
             owner._write_from_product(values, wizard.product_id)
         else:
